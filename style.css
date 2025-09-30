@@ -1,25 +1,74 @@
-body{
-    background-color: #0B0F14;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 100vh;
+* {
+  color: white;
 }
-.haut{
-    background-color: #121821;
+body {
+  background-color: #0b0f14;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
 }
-.droite{
-   background-color: #121821;
+.haut {
+  background-color: #121821;
+  border-radius: 8px;
+  padding: 12px;
 }
-.gauche{
-    background-color: #121821;
+.droite {
+  background-color: #121821;
+  border-radius: 8px;
+  width: 50%;
 }
-.bas{
-    background-color: #121821;
+.gauche {
+  background-color: #121821;
+  border-radius: 8px;
+  width: 50%;
 }
-h1{
-    text-align: center;
+.bas {
+  background-color: #121821;
+  border-radius: 8px;
 }
-.treshaut{
-    text-align: center;
+h1 {
+  text-align: center;
+}
+.treshaut {
+  text-align: center;
+}
+.milieu {
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+}
+
+table {
+  width: max-content;
+  gap: 8px;
+}
+.caractere {
+  font-size: 13px;
+}
+
+button {
+  background-color: #5cc8ff;
+  color: black;
+  border-radius: 8px;
+  font-weight: bold;
+  border: solid 1px #5cc8ff;
+  width: 20%;
+  padding: 12px;
+}
+input {
+  background-color: #0b0f14;
+  border: 1px solid #ffffff1a;
+  border-radius: 4px;
+  width: 73%;
+  padding: 12px;
+}
+
+input::placeholder {
+  color: #545454;
+}
+.bouton {
+  display: flex;
+  flex-direction: row;
+  gap: 6px;
 }
