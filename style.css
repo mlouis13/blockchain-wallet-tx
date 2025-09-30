@@ -59,7 +59,7 @@ button {
   font-weight: bold;
   border: solid 1px #5cc8ff;
   width: 20%;
-  padding: 12px;
+  padding: 12px 14px;
 }
 input {
   background-color: #0b0f14;
@@ -77,7 +77,7 @@ input::placeholder {
 .bouton {
   display: flex;
   flex-direction: row;
-  gap: 6px;
+  gap: 12px;
 }
 .carteprincipale {
   display: flex;
