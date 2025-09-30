@@ -72,3 +72,8 @@ input::placeholder {
   flex-direction: row;
   gap: 6px;
 }
+.carteprincipale {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
